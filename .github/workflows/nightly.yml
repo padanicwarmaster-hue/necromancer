@@ -32,3 +32,4 @@ jobs:
           name: necromancer-${{ matrix.configuration }}-${{ matrix.platform }}
           path: bin/${{ matrix.configuration }}/necromancer${{ matrix.configuration == 'ReleaseAVX2' && '_AVX2' || '' }}.dll
           if-no-files-found: error
+
